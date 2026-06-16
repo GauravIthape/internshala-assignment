@@ -574,6 +574,17 @@
 }
 
 }
+.mobile-menu ul li a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.mobile-menu ul li a img{
+    width:20px;
+    height:20px;
+    object-fit:contain;
+}
   </style>
 </head>
 <body>
@@ -618,14 +629,49 @@
     </a>
     <button onclick="toggleMenu()" style="background:none;border:none;font-size:22px;cursor:pointer;color:#555;">✕</button>
   </div>
-  <ul>
-    <li><a href="#" class="active">🏠 Home</a></li>
-    <li><a href="#">ℹ️ About Us</a></li>
-    <li><a href="#">🤝 Our Services</a></li>
-    <li><a href="#">🏷️ Pricing</a></li>
-    <li><a href="#">❓ FAQ</a></li>
-    <li><a href="#">👤 Contact</a></li>
-  </ul>
+ <ul>
+  <li>
+    <a href="#" class="active">
+      <img src="assets/Home.png" alt="Home">
+      Home
+    </a>
+  </li>
+
+  <li>
+    <a href="#">
+      <img src="assets/AboutUs.png" alt="About Us">
+      About Us
+    </a>
+  </li>
+
+  <li>
+    <a href="#">
+      <img src="assets/Contact.png" alt="Services">
+      Our Services
+    </a>
+  </li>
+
+  <li>
+    <a href="#">
+      <img src="assets/Contact.png" alt="Pricing">
+      Pricing
+    </a>
+  </li>
+
+  <li>
+    <a href="#">
+      <img src="assets/FAQ.png" alt="FAQ">
+      FAQ
+    </a>
+  </li>
+
+  <li>
+    <a href="#">
+      <img src="assets/Contact.png" alt="Contact">
+      Contact
+    </a>
+  </li>
+</ul>
   <a href="#" class="btn-contact">
     <svg width="16" height="16" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.03 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
     Contact Us
